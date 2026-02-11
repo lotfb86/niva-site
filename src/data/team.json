@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Anton Holland",
+    "title": "President & CEO",
+    "role": "Director of Science and Risk Communication",
+    "bio": "Over three decades of experience as a researcher, science writer, knowledge broker, project manager, and communications strategist. Anton began his career as an environmental scientist at the University of Toronto and has since led NIVA's growth into one of Canada's most trusted science and technical communication firms. He is a member of the Council of Science Editors and an advisory council member for the Canadian Ocean Literacy Coalition.",
+    "image": "/images/team/anton-holland.jpg"
+  },
+  {
+    "name": "Peter Vasdi",
+    "title": "Partner & Vice-President",
+    "role": "Founder",
+    "bio": "Peter founded NIVA in 1978 after graduating in Aeronautical Engineering and working as a technical writer. His vision for a firm dedicated to making complex information accessible has guided NIVA for over four decades. Peter's focus areas include knowledge management and strategic communication.",
+    "image": "/images/team/peter-vasdi.jpg"
+  },
+  {
+    "name": "Sean Young-Steinberg",
+    "title": "Director, Marketing & Strategic Communications",
+    "role": "Strategic Lead",
+    "bio": "With over 20 years of experience in progressively senior roles within government, trade associations, and agency settings, Sean leads NIVA's strategic communications and design practices. He brings deep expertise in brand strategy, stakeholder engagement, and integrated marketing communications.",
+    "image": "/images/team/sean-young-steinberg.jpg"
+  },
+  {
+    "name": "Alice Petersen",
+    "title": "Senior Editor",
+    "role": "Editorial",
+    "bio": "Alice ensures every document meets NIVA's rigorous editorial standards, bringing meticulous attention to clarity, consistency, and accuracy across all client deliverables.",
+    "image": "/images/team/alice-petersen.jpg"
+  },
+  {
+    "name": "Melanie Pauz\u00e9",
+    "title": "Programmer & Senior Desktop Publisher",
+    "role": "Production",
+    "bio": "Melanie combines technical programming skills with expert desktop publishing to produce polished, professional documents and digital assets for NIVA's clients.",
+    "image": "/images/team/melanie-pauze.jpg"
+  },
+  {
+    "name": "Alison Kellar",
+    "title": "Lead Graphic Designer",
+    "role": "Design",
+    "bio": "Alison leads NIVA's graphic design practice, creating compelling visual communications including infographics, publication layouts, and data visualizations for clients across government and the private sector.",
+    "image": "/images/team/alison-kellar.jpg"
+  },
+  {
+    "name": "Caroline Ethier",
+    "title": "Project Manager & Knowledge Impact Lead",
+    "role": "Project Management",
+    "bio": "Caroline manages complex communication projects from inception to delivery, ensuring timelines, budgets, and quality standards are met while maximizing the real-world impact of every initiative.",
+    "image": "/images/team/caroline-ethier.jpg"
+  },
+  {
+    "name": "Lynne Demmery",
+    "title": "Document Formatter",
+    "role": "Production",
+    "bio": "Lynne ensures every NIVA deliverable meets exacting formatting and layout standards, transforming raw content into polished, professional documents.",
+    "image": "/images/team/lynne-demmery.jpg"
+  },
+  {
+    "name": "Meaghan Rouse",
+    "title": "Office Administrator",
+    "role": "Operations",
+    "bio": "Meaghan keeps NIVA running smoothly, managing office operations and administration to support the team's delivery of exceptional client work.",
+    "image": "/images/team/meaghan-rouse.jpg"
+  }
+]

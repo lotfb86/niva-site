@@ -1,0 +1,141 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import blog from '../../data/blog.json';
+
+export function getStaticPaths() {
+  return blog.map((post) => ({
+    params: { id: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const related = blog.filter((p) => p.id !== post.id).slice(0, 2);
+
+const sampleContent: Record<string, string> = {
+  '5-ways-to-lead-through-communication-change': `
+    <p>Organizational change is inevitable. Whether it's a new policy, a structural reorganization, or a shift in strategic direction, every change demands clear, empathetic communication to succeed. Without it, even the best-designed initiatives can falter under the weight of confusion, resistance, and disengagement.</p>
+    <p>At NIVA, we've supported dozens of government and institutional clients through major change programs. Here are five strategies we've seen work time and again.</p>
+    <h2>1. Start with the "Why"</h2>
+    <p>People don't resist change — they resist being changed without understanding the reason. Before rolling out any new initiative, ensure leadership has a clear, compelling narrative about why this change matters. Frame it in terms your audience cares about: their daily work, their team's goals, or the mission of the organization.</p>
+    <h2>2. Communicate Early and Often</h2>
+    <p>Silence breeds speculation. The moment a change is decided, begin communicating — even if you don't have all the details yet. Acknowledging uncertainty is far better than leaving a vacuum for rumour to fill. Establish a regular cadence of updates so people know when to expect new information.</p>
+    <h2>3. Tailor Messages to Different Audiences</h2>
+    <p>A one-size-fits-all approach rarely works. Executives, managers, and front-line staff all have different concerns and information needs. Develop audience-specific messaging that addresses what each group needs to know, feel, and do.</p>
+    <h2>4. Equip Managers as Communication Champions</h2>
+    <p>Managers are your most important communication channel during change. They're the people employees trust most, yet they're often the least prepared to communicate effectively. Provide managers with talking points, FAQs, and coaching to help them have productive conversations with their teams.</p>
+    <h2>5. Measure and Adapt</h2>
+    <p>Communication isn't a one-and-done activity. Use pulse surveys, feedback mechanisms, and engagement metrics to assess how well your messages are landing. Be prepared to adjust your approach based on what you learn.</p>
+    <h2>The Bottom Line</h2>
+    <p>Change communication is not just about sending emails or posting on the intranet. It's about building understanding, trust, and buy-in at every level of the organization. When done well, it transforms resistance into engagement and uncertainty into momentum.</p>
+  `,
+  'talking-to-the-public-about-risk': `
+    <p>Risk communication is one of the most consequential — and most misunderstood — disciplines in science communication. When done poorly, it can induce unnecessary panic or, conversely, breed dangerous complacency. When done well, it empowers people to make informed decisions about their health, safety, and environment.</p>
+    <h2>The Challenge of Communicating Risk</h2>
+    <p>The fundamental challenge is this: experts think about risk in terms of probabilities and statistical distributions, but the public experiences risk through emotions, personal experience, and trust. Bridging this gap requires more than simply translating technical language — it requires understanding how people process uncertainty.</p>
+    <h2>Principles of Effective Risk Communication</h2>
+    <p>Based on our experience working with Health Canada, Environment and Climate Change Canada, and other science-based organizations, we've identified several key principles.</p>
+    <h3>Be transparent about what you know and don't know</h3>
+    <p>Admitting uncertainty doesn't undermine credibility — it builds it. Audiences are sophisticated enough to know that science evolves, and they respect communicators who are honest about the limits of current knowledge.</p>
+    <h3>Use concrete comparisons</h3>
+    <p>Abstract statistics like "1 in 10,000 risk" mean little to most people. Instead, compare risks to familiar experiences. Provide context that helps people calibrate their concern appropriately.</p>
+    <h3>Acknowledge emotions</h3>
+    <p>Fear, anger, and anxiety are valid responses to risk information. Don't dismiss them. Instead, acknowledge these feelings while providing clear, actionable guidance about what people can do to protect themselves.</p>
+    <h3>Test your messages</h3>
+    <p>What makes sense to an expert often confuses a lay audience. Always test your risk communication materials with representative members of your target audience before deploying them broadly.</p>
+    <h2>Looking Ahead</h2>
+    <p>As climate change, emerging technologies, and public health challenges continue to evolve, the need for skilled risk communicators will only grow. Organizations that invest in building this capacity now will be better positioned to maintain public trust when it matters most.</p>
+  `,
+  'covid-19-clear-public-health-messaging': `
+    <p>The COVID-19 pandemic was, among many things, a massive stress test for public health communication worldwide. It revealed both the power and the limitations of how governments and health organizations communicate with the public during a crisis.</p>
+    <h2>What Worked</h2>
+    <p>The most effective public health messaging during COVID-19 shared several common characteristics. It was timely, honest about uncertainty, culturally appropriate, and delivered through trusted channels. Organizations that had invested in communication infrastructure before the pandemic were measurably more effective.</p>
+    <h2>What Didn't Work</h2>
+    <p>Overly technical language alienated large segments of the public. Inconsistent messaging between different levels of government eroded trust. And the failure to tailor messages for different communities — particularly Indigenous, rural, and newcomer populations — left significant gaps in public understanding.</p>
+    <h2>Lessons for the Future</h2>
+    <p>The pandemic taught us that public health communication must be treated as critical infrastructure, not an afterthought. Organizations need standing communication capacity, pre-tested message frameworks, and relationships with trusted community voices that can be activated quickly when a crisis emerges.</p>
+    <p>At NIVA, we've applied these lessons across our work with federal health agencies, helping them build communication systems that are resilient, inclusive, and ready for the next challenge.</p>
+  `,
+  'communicating-change-strategies-government': `
+    <p>Government organizations face unique communication challenges when implementing change. The scale is often enormous, stakeholders are diverse and dispersed, and the consequences of miscommunication can affect millions of citizens. Yet despite these stakes, change communication in the public sector is often treated as an afterthought.</p>
+    <h2>Understanding the Government Context</h2>
+    <p>Change in government doesn't happen in a vacuum. It unfolds within complex environments shaped by political timelines, bureaucratic structures, union agreements, and public scrutiny. Any change communication strategy must account for these realities.</p>
+    <h2>A Strategic Approach</h2>
+    <p>Effective change communication in government starts with stakeholder mapping — understanding who is affected, who influences outcomes, and who needs to be engaged at each stage of the process. From there, it's about developing a phased messaging framework that aligns communication activities with the change timeline.</p>
+    <h2>Common Pitfalls</h2>
+    <p>We've seen government change initiatives stumble when leaders assume that a single Town Hall or email blast constitutes adequate communication. Effective change requires sustained, multi-channel engagement over weeks and months, not a single announcement.</p>
+    <p>Another common pitfall is focusing exclusively on the rational case for change while ignoring the emotional dimension. People's identities, routines, and relationships are all disrupted by organizational change, and communication must acknowledge this.</p>
+  `,
+  'science-risk-communication-digital-age-webinar': `
+    <p>Our recent webinar, "Science and Risk Communication in the Digital Age," brought together practitioners from across the communication landscape to explore how organizations can reach audiences effectively in an era of information overload and declining institutional trust.</p>
+    <h2>Key Themes</h2>
+    <p>Participants discussed several recurring themes, including the challenge of communicating scientific uncertainty in an environment that rewards certainty, the role of social media as both amplifier and distorter of risk information, and the importance of building communication strategies that are resilient to misinformation.</p>
+    <h2>Practical Takeaways</h2>
+    <p>The webinar yielded several practical insights for communication professionals. First, organizations need to invest in "pre-bunking" — proactively addressing likely misinformation before it takes hold. Second, visual communication and data visualization are increasingly important tools for making complex information accessible. Third, knowledge mobilization strategies must be designed with specific audiences in mind, not as generic information dumps.</p>
+    <h2>What's Next</h2>
+    <p>We'll be hosting more events in the coming months exploring specific aspects of science and risk communication. Stay tuned for announcements on our insights page.</p>
+  `,
+};
+---
+
+<BaseLayout title={`${post.title} | NIVA Inc.`} description={post.excerpt}>
+  <article class="py-24 sm:py-32">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="mb-12">
+        <a href="/insights" class="inline-flex items-center gap-2 text-sm text-niva-blue hover:underline mb-6">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+          Back to Insights
+        </a>
+        <div class="flex items-center gap-3 text-sm text-niva-slate mb-4">
+          <span class="px-3 py-1 rounded-full bg-niva-light text-niva-blue font-medium">{post.category}</span>
+          <span>{post.readTime} read</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-niva-navy leading-tight">{post.title}</h1>
+        <div class="mt-6 flex items-center gap-4">
+          <div class="w-12 h-12 bg-gradient-to-br from-niva-blue to-niva-navy rounded-full flex items-center justify-center">
+            <span class="text-sm font-bold text-white">{post.author.split(' ').map((n: string) => n[0]).join('')}</span>
+          </div>
+          <div>
+            <p class="font-semibold text-niva-navy">{post.author}</p>
+            <time class="text-sm text-niva-slate">{new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</time>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Image -->
+      <div class="mb-12 rounded-2xl overflow-hidden">
+        <img src={post.image} alt={post.title} class="w-full" loading="lazy" />
+      </div>
+
+      <!-- Content -->
+      <div class="prose-niva text-lg" set:html={sampleContent[post.id] || `<p>${post.excerpt}</p>`} />
+
+      <!-- Conversion CTA -->
+      <div class="mt-16 bg-gradient-to-br from-niva-navy to-niva-blue rounded-2xl p-8 sm:p-10 text-center">
+        <h3 class="text-xl sm:text-2xl font-bold text-white">Need help with your communication challenges?</h3>
+        <p class="mt-3 text-gray-300 max-w-lg mx-auto">Our team of experienced communicators can help you turn complex information into clear, compelling content.</p>
+        <a href="/contact" class="group inline-flex items-center gap-2 mt-6 px-8 py-4 bg-white text-niva-navy font-semibold rounded-lg hover:bg-niva-light transition-all shadow-lg">
+          Start a Conversation
+          <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+        </a>
+      </div>
+
+      <!-- Related -->
+      {related.length > 0 && (
+        <div class="mt-20 pt-12 border-t border-gray-200">
+          <h2 class="text-2xl font-bold text-niva-navy mb-8">Related articles</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            {related.map((r) => (
+              <a href={`/insights/${r.id}`} class="group bg-niva-mist rounded-xl p-5 hover:shadow-md transition-all">
+                <p class="text-xs font-medium text-niva-blue mb-2">{r.category}</p>
+                <h3 class="font-bold text-niva-navy group-hover:text-niva-blue transition-colors">{r.title}</h3>
+                <p class="mt-2 text-sm text-niva-slate line-clamp-2">{r.excerpt}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  </article>
+</BaseLayout>

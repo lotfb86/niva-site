@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CTASection from '../components/CTASection.astro';
+import pages from '../data/pages.json';
+import team from '../data/team.json';
+import site from '../data/site.json';
+---
+
+<BaseLayout title={pages.about.title} description={pages.about.description}>
+
+  <PageHero
+    eyebrow="About NIVA"
+    title="Laying out a clear path since 1979."
+    subtitle={`For over four decades, NIVA has been the trusted communication partner for organizations that need to make complex information clear, compelling, and actionable. We've completed ${site.projectsCompleted} projects for ${site.clientsServed} clients across government, defence, science, and the private sector.`}
+    bgImage="/images/pages/about-hero.jpg"
+    ctaText="Explore Our Services"
+    ctaHref="/services"
+    ctaSecondaryText="See Our Work"
+    ctaSecondaryHref="/portfolio"
+  />
+
+  <!-- What We Do -->
+  <section class="py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="text-sm font-semibold text-niva-blue uppercase tracking-wider mb-3">Who We Are</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-niva-navy leading-tight">
+            We enable organizations to communicate better so they can mobilize knowledge into action.
+          </h2>
+          <p class="mt-6 text-lg text-niva-slate leading-relaxed">
+            NIVA transforms complex subject matter into content that is clear, understandable, and relevant. We identify gaps and weaknesses in communications, design improvements, and deploy solutions that achieve measurable results.
+          </p>
+          <p class="mt-4 text-lg text-niva-slate leading-relaxed">
+            Our team brings deep subject-matter fluency across scientific, technical, risk, and change communication disciplines &mdash; serving {site.clientsServed} clients across {site.organizationsServed} organizations, from Canadian federal departments to NATO and the European Space Agency.
+          </p>
+        </div>
+        <div class="relative">
+          <img src="/images/pages/about-secondary.jpg" alt="NIVA team collaboration" class="rounded-2xl shadow-xl w-full" loading="lazy" />
+          <div class="absolute -bottom-6 -left-6 bg-niva-navy text-white p-6 rounded-xl shadow-lg hidden lg:block">
+            <p class="text-3xl font-extrabold">45+</p>
+            <p class="text-sm text-gray-300">Years of excellence</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three Pillars -->
+  <section class="bg-niva-mist py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="reveal bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition-shadow">
+          <div class="w-12 h-12 bg-niva-light rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-niva-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+          </div>
+          <h3 class="text-xl font-bold text-niva-navy">What we do</h3>
+          <p class="mt-3 text-niva-slate leading-relaxed">We enable organizations to communicate better so they can solve problems, achieve goals, and mobilize knowledge into action.</p>
+        </div>
+        <div class="reveal reveal-delay-1 bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition-shadow">
+          <div class="w-12 h-12 bg-niva-light rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-niva-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          </div>
+          <h3 class="text-xl font-bold text-niva-navy">How we do it</h3>
+          <p class="mt-3 text-niva-slate leading-relaxed">We identify gaps and weaknesses in your communications, design improvements, and deploy solutions with deep subject-matter fluency.</p>
+        </div>
+        <div class="reveal reveal-delay-2 bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition-shadow">
+          <div class="w-12 h-12 bg-niva-light rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-niva-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          </div>
+          <h3 class="text-xl font-bold text-niva-navy">Who we serve</h3>
+          <p class="mt-3 text-niva-slate leading-relaxed">{site.clientsServed} clients across {site.organizationsServed} organizations &mdash; from Canadian federal departments to NATO and the European Space Agency.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities -->
+  <section class="py-24 sm:py-32 bg-niva-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading eyebrow="Our Expertise" title="Specialized capabilities" subtitle="We bring deep, focused expertise to every engagement." />
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {['Scientific & technical communication','Research, writing, editing & proofreading','Graphic design & data visualization','Strategy development & change management','Stakeholder engagement & facilitation','Knowledge mobilization & translation'].map((capability) => (
+          <div class="flex items-center gap-3 bg-white p-5 rounded-xl border border-gray-200 hover:border-niva-blue/30 hover:shadow-md transition-all">
+            <svg class="w-5 h-5 text-niva-blue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+            <span class="font-medium text-niva-navy">{capability}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="bg-niva-mist py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading eyebrow="Our Team" title="The people behind the work" subtitle="Our team brings decades of combined experience in communications, design, and project management." />
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {team.map((member) => (
+          <div class="reveal bg-white rounded-2xl p-8 border border-gray-200 border-t-4 border-t-niva-blue hover:shadow-lg transition-shadow text-center">
+            <div class="w-24 h-24 mx-auto bg-gradient-to-br from-niva-blue to-niva-navy rounded-full flex items-center justify-center mb-5 shadow-lg">
+              <span class="text-2xl font-bold text-white">{member.name.split(' ').map((n: string) => n[0]).join('')}</span>
+            </div>
+            <h3 class="text-lg font-bold text-niva-navy">{member.name}</h3>
+            <p class="text-sm font-medium text-niva-blue mt-1">{member.title}</p>
+            <p class="mt-4 text-sm text-niva-slate leading-relaxed">{member.bio}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTASection title="Want to work with our team?" subtitle="Let's discuss how NIVA can support your communication goals." buttonText="Contact Us" buttonHref="/contact" secondaryText="Explore Our Services" secondaryHref="/services" bgImage="/images/stock/strategy-meeting.jpg" />
+</BaseLayout>

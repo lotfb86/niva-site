@@ -1,0 +1,299 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CTASection from '../components/CTASection.astro';
+import pages from '../data/pages.json';
+import site from '../data/site.json';
+import services from '../data/services.json';
+import testimonials from '../data/testimonials.json';
+import portfolio from '../data/portfolio.json';
+
+const featuredTestimonials = testimonials.filter(t => t.featured).slice(0, 3);
+const featuredProjects = portfolio.filter(p => p.featured).slice(0, 6);
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": pages.home.title,
+  "description": pages.home.description,
+  "url": "https://niva.com"
+};
+---
+
+<BaseLayout title={pages.home.title} description={pages.home.description} schema={schema}>
+
+  <!-- Hero -->
+  <section class="relative min-h-[85vh] flex items-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="/images/hero/homepage-hero.jpg" alt="" class="w-full h-full object-cover" loading="eager" />
+      <!-- Layer 1: Warm tint that lets the image show through -->
+      <div class="absolute inset-0 bg-gradient-to-br from-niva-navy/75 via-niva-navy/55 to-niva-blue/30"></div>
+      <!-- Layer 2: Bottom vignette for text readability -->
+      <div class="absolute inset-0 bg-gradient-to-t from-niva-navy/70 via-niva-navy/30 to-transparent"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 sm:py-40">
+      <div class="max-w-3xl">
+        <p class="text-niva-gold font-semibold text-sm uppercase tracking-[0.2em] mb-6 flex items-center gap-3">
+          <span class="w-8 h-px bg-niva-gold"></span>
+          Science &middot; Technical &middot; Strategic Communications
+        </p>
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-[1.1] tracking-tight">
+          We mobilize<br/>knowledge<br/>into action.
+        </h1>
+        <p class="mt-8 text-lg sm:text-xl text-gray-300 leading-relaxed max-w-2xl">
+          NIVA transforms complex science, technical, and policy content into clear, compelling communications that drive decisions and change outcomes. Trusted by {site.clientsServed} clients since {site.founded}.
+        </p>
+        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="/services" class="group px-8 py-4 bg-white text-niva-navy font-semibold rounded-lg hover:bg-niva-light transition-all text-center shadow-lg hover:shadow-xl flex items-center justify-center gap-2">
+            Explore Our Services
+            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+          </a>
+          <a href="/portfolio" class="px-8 py-4 border-2 border-white/40 text-white font-semibold rounded-lg hover:border-white/70 hover:bg-white/10 backdrop-blur-sm transition-all text-center">
+            View Our Work
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce hidden sm:block">
+      <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" /></svg>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="bg-white py-10 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div class="text-center">
+          <p class="text-3xl sm:text-4xl font-extrabold text-niva-navy">{site.projectsCompleted}</p>
+          <p class="mt-1 text-sm font-medium text-niva-slate">Projects Completed</p>
+        </div>
+        <div class="text-center">
+          <p class="text-3xl sm:text-4xl font-extrabold text-niva-navy">{site.clientsServed}</p>
+          <p class="mt-1 text-sm font-medium text-niva-slate">Clients Served</p>
+        </div>
+        <div class="text-center">
+          <p class="text-3xl sm:text-4xl font-extrabold text-niva-navy">{site.organizationsServed}</p>
+          <p class="mt-1 text-sm font-medium text-niva-slate">Organizations</p>
+        </div>
+        <div class="text-center">
+          <p class="text-3xl sm:text-4xl font-extrabold text-niva-navy">45+</p>
+          <p class="mt-1 text-sm font-medium text-niva-slate">Years of Experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Overview -->
+  <section class="py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading
+        eyebrow="What We Do"
+        title="Communication services built for complexity"
+        subtitle="From science writing to strategic planning, we deliver the full spectrum of communication support that government and institutional clients need."
+      />
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {services.map((service) => (
+          <a href={`/services#${service.id}`} class="reveal group relative p-8 rounded-2xl border border-gray-200 hover:border-niva-blue/30 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 bg-niva-light rounded-xl flex items-center justify-center mb-6 group-hover:bg-niva-blue group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-niva-blue group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                {service.icon === 'pencil' && <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />}
+                {service.icon === 'palette' && <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />}
+                {service.icon === 'target' && <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />}
+                {service.icon === 'users' && <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />}
+                {service.icon === 'lightbulb' && <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />}
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-niva-navy group-hover:text-niva-blue transition-colors">{service.title}</h3>
+            <p class="mt-3 text-niva-slate leading-relaxed">{service.summary}</p>
+            <span class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-niva-blue group-hover:gap-2 transition-all">
+              Learn more <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Knowledge Mobilization Feature -->
+  <section class="relative overflow-hidden py-24 sm:py-32">
+    <div class="absolute inset-0">
+      <img src="/images/hero/forest-mist.jpg" alt="" class="w-full h-full object-cover" loading="lazy" />
+      <div class="absolute inset-0 bg-gradient-to-br from-niva-navy/80 via-niva-navy/60 to-niva-blue/40"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="text-sm font-semibold text-niva-gold uppercase tracking-[0.15em] mb-4 flex items-center gap-3">
+            <span class="w-8 h-px bg-niva-gold"></span>
+            Our Signature Capability
+          </p>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+            Don't just share<br/>your knowledge.<br/><span class="text-niva-gold">Mobilize it.</span>
+          </h2>
+          <p class="mt-6 text-lg text-gray-300 leading-relaxed">
+            Knowledge mobilization is what sets NIVA apart. We bridge the gap between research and action — converting findings, discoveries, and evidence into communications that reach decision-makers and drive change.
+          </p>
+          <ul class="mt-8 space-y-4">
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-niva-gold mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+              <span class="text-gray-300">Public health, environmental science, and defence research</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-niva-gold mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+              <span class="text-gray-300">Plain-language summaries for policymakers and the public</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-niva-gold mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+              <span class="text-gray-300">Evidence briefs, research campaigns, and data visualization</span>
+            </li>
+          </ul>
+          <a href="/services#knowledge-mobilization" class="inline-flex items-center gap-2 mt-10 px-6 py-3 bg-white/10 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/20 transition-all">
+            Learn more about Knowledge Mobilization
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+          </a>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+          <div class="space-y-8">
+            <div class="flex items-center gap-5">
+              <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center shrink-0">
+                <span class="text-2xl font-extrabold text-white">45+</span>
+              </div>
+              <div>
+                <p class="font-bold text-white text-lg">Years of Experience</p>
+                <p class="text-sm text-gray-400">Mobilizing knowledge since 1979</p>
+              </div>
+            </div>
+            <div class="w-full h-px bg-white/10"></div>
+            <div class="flex items-center gap-5">
+              <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center shrink-0">
+                <span class="text-2xl font-extrabold text-white">2K+</span>
+              </div>
+              <div>
+                <p class="font-bold text-white text-lg">Projects Completed</p>
+                <p class="text-sm text-gray-400">Across every sector and discipline</p>
+              </div>
+            </div>
+            <div class="w-full h-px bg-white/10"></div>
+            <div class="flex items-center gap-5">
+              <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center shrink-0">
+                <span class="text-2xl font-extrabold text-white">10K+</span>
+              </div>
+              <div>
+                <p class="font-bold text-white text-lg">Documents Produced</p>
+                <p class="text-sm text-gray-400">Reports, publications, and visual materials</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Portfolio -->
+  <section class="py-24 sm:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading
+        eyebrow="Our Work"
+        title="Selected projects"
+        subtitle="A selection from our portfolio of 2,000+ communication projects for leading organizations worldwide."
+      />
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {featuredProjects.map((project) => (
+          <div class="reveal group rounded-2xl overflow-hidden bg-white border border-gray-200 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+            <div class="aspect-[4/3] bg-niva-mist overflow-hidden">
+              <img
+                src={project.image}
+                alt={project.title}
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6">
+              <p class="text-xs font-semibold text-niva-blue uppercase tracking-wider">{project.client}</p>
+              <h3 class="mt-2 text-lg font-bold text-niva-navy group-hover:text-niva-blue transition-colors">{project.title}</h3>
+              <p class="mt-2 text-sm text-niva-slate leading-relaxed">{project.summary}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div class="mt-14 text-center">
+        <a href="/portfolio" class="group inline-flex items-center gap-2 px-8 py-4 border-2 border-niva-navy text-niva-navy font-semibold rounded-lg hover:bg-niva-navy hover:text-white transition-all">
+          View Full Portfolio
+          <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-24 sm:py-32 bg-niva-mist">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading
+        eyebrow="Client Testimonials"
+        title="Trusted by leading organizations"
+        subtitle="Our work speaks for itself — and so do our clients."
+      />
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+        {featuredTestimonials.map((testimonial) => (
+          <blockquote class="reveal bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
+            <div class="flex items-center gap-1 mb-4">
+              {[1,2,3,4,5].map(() => (
+                <svg class="w-5 h-5 text-niva-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+              ))}
+            </div>
+            <p class="text-niva-charcoal leading-relaxed">{testimonial.quote}</p>
+            <footer class="mt-6 pt-4 border-t border-gray-100">
+              <cite class="not-italic">
+                <span class="block font-bold text-niva-navy">{testimonial.organization}</span>
+                <span class="text-sm text-niva-slate">{testimonial.sector}</span>
+              </cite>
+            </footer>
+          </blockquote>
+        ))}
+      </div>
+      <div class="mt-12 text-center">
+        <a href="/testimonials" class="text-niva-blue font-semibold hover:underline inline-flex items-center gap-1">
+          Read all testimonials
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="py-24 sm:py-32 bg-niva-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading
+        eyebrow="Industries We Serve"
+        title="Deep expertise across sectors"
+        subtitle="We specialize in communicating complex subject matter across a wide range of fields."
+      />
+      <div class="mt-12 flex flex-wrap justify-center gap-3">
+        {[
+          'Public Health', 'Life Sciences', 'Emergency Management', 'Environmental Protection',
+          'Ocean & Marine Science', 'Defence & Security', 'Aerospace', 'Natural Resources',
+          'Nuclear Power', 'Genomics', 'Food Safety', 'Space Exploration',
+          'International Trade', 'Technology Innovation', 'Indigenous Affairs', 'Climate Science'
+        ].map((industry) => (
+          <span class="px-5 py-2.5 bg-niva-mist text-niva-navy text-sm font-medium rounded-full border border-gray-200 hover:border-niva-blue hover:bg-niva-light transition-colors">{industry}</span>
+        ))}
+      </div>
+      <div class="mt-10 text-center">
+        <a href="/services" class="inline-flex items-center gap-2 text-niva-blue font-semibold hover:text-niva-navy transition-colors">
+          See how we serve your industry
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Ready to communicate with impact?"
+    subtitle="Tell us about your project. We'll show you how 45 years of expertise can make the difference."
+    buttonText="Get a Quote"
+    buttonHref="/contact"
+    secondaryText="View Our Process"
+    secondaryHref="/process"
+    bgImage="/images/hero/landscape-road.jpg"
+  />
+</BaseLayout>

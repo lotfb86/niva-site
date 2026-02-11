@@ -1,0 +1,52 @@
+---
+interface Props {
+  title?: string;
+  subtitle?: string;
+  buttonText?: string;
+  buttonHref?: string;
+  secondaryText?: string;
+  secondaryHref?: string;
+  bgImage?: string;
+  variant?: 'default' | 'warm' | 'light';
+}
+
+const {
+  title = "Ready to get started?",
+  subtitle = "Let's talk about how NIVA can help you communicate with impact.",
+  buttonText = "Get a Quote",
+  buttonHref = "/contact",
+  secondaryText,
+  secondaryHref,
+  bgImage,
+  variant = 'default'
+} = Astro.props;
+
+const isLight = variant === 'light';
+const overlayClass = variant === 'warm'
+  ? 'bg-gradient-to-br from-niva-navy/70 via-niva-charcoal/60 to-niva-gold/20'
+  : 'bg-gradient-to-br from-niva-navy/75 via-niva-navy/60 to-niva-blue/50';
+---
+
+<section class={`relative overflow-hidden ${isLight ? 'bg-niva-mist' : 'bg-niva-navy'} py-20 sm:py-24`}>
+  {bgImage && !isLight && (
+    <div class="absolute inset-0">
+      <img src={bgImage} alt="" class="w-full h-full object-cover" loading="lazy" />
+      <div class={`absolute inset-0 ${overlayClass}`}></div>
+    </div>
+  )}
+  <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class={`text-3xl sm:text-4xl font-bold ${isLight ? 'text-niva-navy' : 'text-white'}`}>{title}</h2>
+    <p class={`mt-4 text-lg max-w-2xl mx-auto ${isLight ? 'text-niva-slate' : 'text-gray-300'}`}>{subtitle}</p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href={buttonHref} class={`group px-8 py-4 font-semibold rounded-lg text-center text-lg shadow-lg hover:shadow-xl transition-all inline-flex items-center justify-center gap-2 ${isLight ? 'bg-niva-navy text-white hover:bg-niva-blue' : 'bg-white text-niva-navy hover:bg-niva-light'}`}>
+        {buttonText}
+        <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+      </a>
+      {secondaryText && secondaryHref && (
+        <a href={secondaryHref} class={`px-8 py-4 border-2 font-semibold rounded-lg transition-all text-center ${isLight ? 'border-niva-navy/30 text-niva-navy hover:border-niva-navy/60 hover:bg-niva-navy/5' : 'border-white/40 text-white hover:border-white/70 hover:bg-white/10 backdrop-blur-sm'}`}>
+          {secondaryText}
+        </a>
+      )}
+    </div>
+  </div>
+</section>

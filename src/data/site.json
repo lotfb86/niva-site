@@ -1,0 +1,28 @@
+{
+  "name": "NIVA Inc.",
+  "tagline": "Communicate with impact.",
+  "phone": "613-761-0975",
+  "email": "contactus@niva.com",
+  "careersEmail": "careers@niva.com",
+  "address": {
+    "street": "2 Goodfellow Court",
+    "city": "Ottawa",
+    "province": "ON",
+    "postalCode": "K2R 1C8",
+    "country": "Canada"
+  },
+  "social": {
+    "linkedin": "https://www.linkedin.com/company/niva-inc",
+    "twitter": "https://twitter.com/nivainc",
+    "facebook": "https://www.facebook.com/nivainc",
+    "instagram": "https://www.instagram.com/nivainc",
+    "youtube": "https://www.youtube.com/channel/nivainc"
+  },
+  "founded": 1979,
+  "yearsExperience": "45+",
+  "projectsCompleted": "2,000+",
+  "clientsServed": "500+",
+  "organizationsServed": "130+",
+  "documentsProduced": "10,000+",
+  "copyright": "NIVA Inc. All Rights Reserved."
+}

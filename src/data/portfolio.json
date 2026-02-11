@@ -1,0 +1,122 @@
+[
+  {
+    "id": "esa-white-papers",
+    "title": "ESA White Paper Series",
+    "client": "European Space Agency",
+    "sector": "International",
+    "service": "science-communication",
+    "summary": "Authored and designed a series of white papers on artificial intelligence and emerging technology topics for the European Space Agency, translating complex research into accessible, authoritative publications.",
+    "image": "/images/portfolio/esa-white-paper.png",
+    "featured": true
+  },
+  {
+    "id": "nato-sto-2024",
+    "title": "NATO STO 2024 CPoW Report",
+    "client": "NATO Science & Technology Organization",
+    "sector": "Defence",
+    "service": "editing-publishing",
+    "summary": "Provided editorial, design, and publication services for NATO's Science and Technology Organization, producing the 2024 Collaborative Programme of Work report to professional standards.",
+    "image": "/images/portfolio/nato-cpow-2023.png",
+    "featured": true
+  },
+  {
+    "id": "eccc-water-infographics",
+    "title": "Canada Water Agency Science Infographics",
+    "client": "Environment and Climate Change Canada",
+    "sector": "Federal Government",
+    "service": "graphic-design",
+    "summary": "Created a suite of infographics and plain-language summaries for Canada Water Agency science themes, making complex water science data accessible to policymakers and the public.",
+    "image": "/images/portfolio/eccc-water-04.png",
+    "featured": true
+  },
+  {
+    "id": "coha-research",
+    "title": "COHA Research Communications",
+    "client": "Canadian One Health Antimicrobial Resistance Alliance",
+    "sector": "Association",
+    "service": "knowledge-mobilization",
+    "summary": "Developed research communication materials for COHA's research cluster projects, translating antimicrobial resistance research findings into actionable stakeholder communications.",
+    "image": "/images/portfolio/coha-research-2.png",
+    "featured": true
+  },
+  {
+    "id": "wwf-annual-report",
+    "title": "WWF-Canada Annual Report",
+    "client": "World Wildlife Fund Canada",
+    "sector": "NGO",
+    "service": "graphic-design",
+    "summary": "Designed and produced WWF-Canada's 2020 Annual Report, combining compelling data visualization with conservation storytelling to engage donors and stakeholders.",
+    "image": "/images/portfolio/wwf-cover.jpg",
+    "featured": true
+  },
+  {
+    "id": "nato-sto-highlights",
+    "title": "NATO STO Annual Highlights",
+    "client": "NATO Science & Technology Organization",
+    "sector": "Defence",
+    "service": "editing-publishing",
+    "summary": "Designed and published the annual highlights report showcasing NATO STO's science and technology achievements, including timeline infographics and data visualizations.",
+    "image": "/images/portfolio/nato-timeline.png",
+    "featured": true
+  },
+  {
+    "id": "coha-national-strategy",
+    "title": "Greener Horizons 2030 National Strategy",
+    "client": "Canadian One Health Antimicrobial Resistance Alliance",
+    "sector": "Association",
+    "service": "strategic-communications",
+    "summary": "Produced the national strategy report and government relations communication materials for COHA's Greener Horizons 2030 initiative, including visual identity development.",
+    "image": "/images/portfolio/coha-strategy.png",
+    "featured": false
+  },
+  {
+    "id": "dfo-oceans-report",
+    "title": "Canada's Oceans Now Report",
+    "client": "Fisheries and Oceans Canada",
+    "sector": "Federal Government",
+    "service": "science-communication",
+    "summary": "Produced the Canada's Oceans Now report, translating complex marine science research into a comprehensive public-facing publication on the state of Canada's ocean environments.",
+    "image": "/images/portfolio/dfo-cover.jpg",
+    "featured": false
+  },
+  {
+    "id": "parks-canada",
+    "title": "Parks Canada Action Plan",
+    "client": "Parks Canada",
+    "sector": "Federal Government",
+    "service": "strategic-communications",
+    "summary": "Developed the communication strategy and action plan supporting Parks Canada's operational and public engagement objectives.",
+    "image": "/images/portfolio/parks-canada-cover.png",
+    "featured": false
+  },
+  {
+    "id": "esa-ai-white-paper",
+    "title": "ESA AI White Paper",
+    "client": "European Space Agency",
+    "sector": "International",
+    "service": "science-communication",
+    "summary": "Developed a comprehensive white paper exploring the applications of artificial intelligence in space science and operations for the European Space Agency.",
+    "image": "/images/portfolio/esa-ai-cover.png",
+    "featured": false
+  },
+  {
+    "id": "chs-blue-economy",
+    "title": "Blue Economy Infographic Series",
+    "client": "Canadian Hydrographic Service",
+    "sector": "Federal Government",
+    "service": "graphic-design",
+    "summary": "Created data-driven infographics illustrating Canada's blue economy indicators, making ocean economic data accessible and visually compelling for policymakers.",
+    "image": "/images/portfolio/chs-infographic.png",
+    "featured": false
+  },
+  {
+    "id": "nccih-indigenous-health",
+    "title": "Indigenous Health Knowledge Products",
+    "client": "National Collaborating Centre for Indigenous Health",
+    "sector": "Non-Profit",
+    "service": "knowledge-mobilization",
+    "summary": "Developed knowledge mobilization products translating Indigenous health research into accessible formats for healthcare practitioners and community leaders.",
+    "image": "/images/portfolio/nccih.png",
+    "featured": false
+  }
+]

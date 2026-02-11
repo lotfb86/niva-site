@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "NIVA Inc. | Science & Technical Communication Firm | Ottawa, Canada",
+    "description": "NIVA is a specialized communications firm based in Ottawa, Canada. We transform complex science, technical, and policy content into clear, impactful communications for government, defence, and international organizations.",
+    "ogImage": "/images/og-home.jpg"
+  },
+  "about": {
+    "title": "About NIVA Inc. | Ottawa Communication Consultants Since 1979",
+    "description": "Since 1979, NIVA has completed over 2,000 communication projects for 500+ clients including NATO, Health Canada, and the European Space Agency. Learn about our team and approach.",
+    "ogImage": "/images/og-about.jpg"
+  },
+  "services": {
+    "title": "Communication Services | Writing, Design, Strategy & Knowledge Mobilization",
+    "description": "NIVA delivers expert writing, editing, graphic design, strategic communications, stakeholder engagement, and knowledge mobilization services for government and institutional clients.",
+    "ogImage": "/images/og-services.jpg"
+  },
+  "portfolio": {
+    "title": "Project Portfolio | Science & Government Communication Projects",
+    "description": "Explore NIVA's portfolio of 2,000+ communication projects for clients including NATO, Environment Canada, WWF-Canada, the European Space Agency, and 50+ federal agencies.",
+    "ogImage": "/images/og-portfolio.jpg"
+  },
+  "process": {
+    "title": "Our Process | Proven 4-Phase Communication Project Framework",
+    "description": "NIVA's proven four-phase process — Analyze, Organize, Write, Publish — delivers predictable, high-quality outcomes. Honed over 40+ years and 2,000+ projects.",
+    "ogImage": "/images/og-process.jpg"
+  },
+  "clients": {
+    "title": "Our Clients | 500+ Government, Defence & International Organizations",
+    "description": "NIVA serves 500+ clients across 130+ organizations including Canadian federal departments, NATO, the European Space Agency, WWF-Canada, and leading private sector firms.",
+    "ogImage": "/images/og-clients.jpg"
+  },
+  "testimonials": {
+    "title": "Client Testimonials | What Our Clients Say About NIVA",
+    "description": "Read what Health Canada, Defence Research, Procter & Gamble, and other organizations say about NIVA's communication services, project management, and quality.",
+    "ogImage": "/images/og-testimonials.jpg"
+  },
+  "insights": {
+    "title": "Insights & Blog | Communication Strategy Articles by NIVA Inc.",
+    "description": "Expert articles on science communication, risk messaging, change management, and knowledge mobilization from NIVA's experienced team of communication professionals.",
+    "ogImage": "/images/og-insights.jpg"
+  },
+  "careers": {
+    "title": "Careers at NIVA Inc. | Communication Jobs in Ottawa",
+    "description": "Join NIVA's team of experienced writers, editors, designers, and strategists. We offer competitive compensation, benefits, and meaningful work with leading organizations.",
+    "ogImage": "/images/og-careers.jpg"
+  },
+  "contact": {
+    "title": "Contact NIVA Inc. | Request a Quote | Ottawa, Canada",
+    "description": "Contact NIVA for communication project quotes, career inquiries, or general questions. Located in Ottawa, Canada. Phone: 613-761-0975. Email: contactus@niva.com.",
+    "ogImage": "/images/og-contact.jpg"
+  }
+}

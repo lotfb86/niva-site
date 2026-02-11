@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CTASection from '../components/CTASection.astro';
+import pages from '../data/pages.json';
+import portfolio from '../data/portfolio.json';
+import site from '../data/site.json';
+
+const featured = portfolio.filter((p) => p.featured);
+const other = portfolio.filter((p) => !p.featured);
+---
+
+<BaseLayout title={pages.portfolio.title} description={pages.portfolio.description}>
+
+  <PageHero
+    eyebrow="Our Work"
+    title="Communication projects that make an impact."
+    subtitle={`Explore a selection of the ${site.projectsCompleted} projects we've delivered for government, defence, science, and private sector clients.`}
+    bgImage="/images/pages/portfolio-hero.jpg"
+    ctaText="Start a Conversation"
+    ctaHref="/contact"
+    ctaSecondaryText="Our Process"
+    ctaSecondaryHref="/process"
+  />
+
+  <!-- Featured Projects -->
+  <section class="py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading eyebrow="Featured Work" title="Selected projects" subtitle="A closer look at some of our most impactful communication projects." />
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {featured.map((project) => (
+          <div class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-all">
+            <div class="aspect-[4/3] overflow-hidden bg-niva-light">
+              <img src={project.image} alt={project.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="text-xs font-semibold text-niva-blue uppercase tracking-wider">{project.client}</span>
+                <span class="text-xs text-niva-slate">&middot; {project.sector}</span>
+              </div>
+              <h3 class="text-lg font-bold text-niva-navy leading-snug">{project.title}</h3>
+              <p class="mt-2 text-sm text-niva-slate leading-relaxed">{project.summary}</p>
+              <a href="/contact" class="inline-flex items-center gap-1 mt-4 text-sm font-semibold text-niva-blue hover:text-niva-navy transition-colors">
+                Request a similar project
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- More Projects -->
+  <section class="bg-niva-mist py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading eyebrow="More Work" title="Additional projects" />
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {other.map((project) => (
+          <div class="group bg-white rounded-xl overflow-hidden border border-gray-200 hover:shadow-lg transition-all">
+            <div class="aspect-[3/2] overflow-hidden bg-niva-light">
+              <img src={project.image} alt={project.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="p-5">
+              <div class="flex items-center gap-2 mb-1">
+                <span class="text-xs font-semibold text-niva-blue uppercase tracking-wider">{project.client}</span>
+                <span class="text-xs text-niva-slate">&middot; {project.sector}</span>
+              </div>
+              <h3 class="font-bold text-niva-navy">{project.title}</h3>
+              <p class="mt-1 text-sm text-niva-slate">{project.summary}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTASection title="Have a project in mind?" subtitle="We'd love to learn about your communication challenge." buttonText="Start a Conversation" buttonHref="/contact" secondaryText="See Our Process" secondaryHref="/process" bgImage="/images/stock/team-collaboration.jpg" />
+</BaseLayout>

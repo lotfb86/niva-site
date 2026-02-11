@@ -1,0 +1,57 @@
+[
+  {
+    "id": "5-ways-to-lead-through-communication-change",
+    "title": "5 Ways to Lead Through Communication Change",
+    "excerpt": "Organizational change demands more than new policies — it demands clear, empathetic communication. Discover five proven strategies that help leaders guide their teams through transitions with transparency, trust, and measurable engagement outcomes.",
+    "date": "2024-11-15",
+    "author": "NIVA Team",
+    "category": "Change Communications",
+    "image": "/images/blog/change-guide-preview.png",
+    "featured": true,
+    "readTime": "5 min"
+  },
+  {
+    "id": "talking-to-the-public-about-risk",
+    "title": "Talking to the Public About Risk: A Science Communicator's Guide",
+    "excerpt": "Risk communication is one of the most challenging disciplines in science communication. This guide explores how to translate complex hazard assessments and probability data into clear, actionable messaging that builds public trust without inducing unnecessary alarm.",
+    "date": "2024-10-28",
+    "author": "Anton Holland",
+    "category": "Science Communication",
+    "image": "/images/blog/risk-guide-preview.png",
+    "featured": true,
+    "readTime": "8 min"
+  },
+  {
+    "id": "covid-19-clear-public-health-messaging",
+    "title": "COVID-19 and the Power of Clear Public Health Messaging",
+    "excerpt": "The pandemic underscored how vital plain-language, science-based communication is during a public health crisis. We examine the lessons learned from COVID-19 messaging campaigns and how organizations can apply those insights to future emergency communications.",
+    "date": "2024-09-12",
+    "author": "Anton Holland",
+    "category": "Public Health",
+    "image": "/images/blog/co2-environment.jpg",
+    "featured": true,
+    "readTime": "6 min"
+  },
+  {
+    "id": "communicating-change-strategies-government",
+    "title": "Communicating Change: Strategies for Government Organizations",
+    "excerpt": "Government agencies face unique challenges when rolling out policy changes to internal teams and the public. From stakeholder mapping to phased messaging frameworks, learn strategic communication approaches tailored for the public sector.",
+    "date": "2024-08-20",
+    "author": "NIVA Team",
+    "category": "Strategic Communications",
+    "image": "/images/blog/nuclear.png",
+    "featured": false,
+    "readTime": "7 min"
+  },
+  {
+    "id": "science-risk-communication-digital-age-webinar",
+    "title": "Science and Risk Communication in the Digital Age: Webinar Recap",
+    "excerpt": "Our recent webinar brought together experts in science communication, digital media strategy, and knowledge mobilization to discuss how organizations can cut through misinformation and reach audiences effectively in an increasingly fragmented media landscape.",
+    "date": "2024-07-05",
+    "author": "NIVA Team",
+    "category": "Knowledge Mobilization",
+    "image": "/images/blog/webinar-cover.jpg",
+    "featured": false,
+    "readTime": "4 min"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "intro": "Our proven system and attention to detail ensures the best possible outcome. We engage and update clients throughout each phase, with rapid turnaround for revisions and adjustments to project requirements.",
+  "approach": "NIVA's projects follow best practices honed over four decades of successful application. Our comprehensive framework includes four key phases along the project continuum.",
+  "phases": [
+    {
+      "number": 1,
+      "title": "Analyze & Plan",
+      "description": "We start by understanding your objectives, audiences, and existing communication landscape. Through stakeholder interviews, needs analysis, and strategic planning sessions, we define a clear path forward.",
+      "deliverables": [
+        "Strategic communications planning",
+        "Needs analysis",
+        "Research and SME consultation",
+        "One-on-one interviews",
+        "Group facilitation"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Organize & Design",
+      "description": "We create the structural and visual framework for your project. This includes information architecture, design concepts, templates, and style guides that ensure consistency across all deliverables.",
+      "deliverables": [
+        "Project management",
+        "Content organization",
+        "Graphic and web design",
+        "Standards development",
+        "Templates and style guides"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Write & Edit",
+      "description": "Our writers and editors transform complex subject matter into clear, compelling content. Every piece is reviewed for accuracy, readability, and alignment with your communication objectives.",
+      "deliverables": [
+        "Policies and procedures",
+        "Standards and guidelines",
+        "Research reports",
+        "Success stories",
+        "Web content"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Publish & Promote",
+      "description": "We bring your project across the finish line with rigorous quality assurance, final production, and launch support. We ensure your communications reach the right audiences through the right channels.",
+      "deliverables": [
+        "Editorial quality assurance",
+        "Website validation",
+        "Focus testing",
+        "Marketing collateral",
+        "Launch and promotion plans"
+      ]
+    }
+  ],
+  "checklist": [
+    "Project Planning",
+    "Consultation & Facilitation",
+    "Document Design",
+    "Research",
+    "Content Validation",
+    "Writing & Editing",
+    "Collaborative Review",
+    "Graphics & Visual Enhancement",
+    "Localization",
+    "Quality Assurance"
+  ]
+}

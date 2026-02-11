@@ -1,0 +1,87 @@
+[
+  {
+    "id": "writing-editing",
+    "title": "Writing & Editing",
+    "subtitle": "Powerful words, clear impact",
+    "ctaText": "Discuss a Writing Project",
+    "icon": "pencil",
+    "summary": "We turn complex subject matter into content that's clear, understandable, and compelling. From technical reports to plain-language summaries, every word is purposeful.",
+    "description": "With over 2,000 communication projects completed, our writers and editors bring deep subject-matter fluency to every assignment. We don't just polish prose — we restructure content so it reaches and resonates with your audience. Every deliverable passes through rigorous quality control: fact-checking, style consistency, plain-language review, and editorial sign-off.",
+    "deliverables": [
+      "Technical and scientific writing",
+      "Plain-language summaries",
+      "Editing and proofreading",
+      "Report writing and formatting",
+      "Web content and copywriting",
+      "Policy and regulatory documents"
+    ]
+  },
+  {
+    "id": "graphic-design",
+    "title": "Graphic Design & Data Visualization",
+    "subtitle": "Impact by design",
+    "ctaText": "Discuss a Design Project",
+    "icon": "palette",
+    "summary": "We transform data and information into visual stories that inform, persuade, and inspire action — from infographics to full publication design.",
+    "description": "Our design team specializes in making complex information visually accessible. We create everything from single-page infographics to complete publication systems with consistent branding. Our data visualization work has been used by NATO, Environment and Climate Change Canada, and the European Space Agency to communicate research findings to diverse audiences.",
+    "deliverables": [
+      "Infographics and data visualization",
+      "Publication and report design",
+      "Brand identity and style guides",
+      "Presentation design",
+      "Illustration and iconography",
+      "Digital and print layout"
+    ]
+  },
+  {
+    "id": "strategic-communications",
+    "title": "Strategic Communications",
+    "subtitle": "Smarter tactics, measurable outcomes",
+    "ctaText": "Discuss a Strategy Project",
+    "icon": "target",
+    "summary": "We develop communication strategies grounded in research and audience insight — not guesswork. Every plan includes measurable objectives and clear tactics.",
+    "description": "Our strategic communications practice begins with understanding your context: stakeholder landscape, organizational objectives, audience needs, and existing communication assets. We conduct SWOT analyses of current materials, run interviews and workshops with key stakeholders, and deliver actionable strategies with built-in measurement frameworks. The result is a roadmap you can execute with confidence.",
+    "deliverables": [
+      "Communication strategies and plans",
+      "Stakeholder analysis and mapping",
+      "Audience research and segmentation",
+      "SWOT and gap analysis",
+      "Measurement frameworks and KPIs",
+      "Marketing and promotion plans"
+    ]
+  },
+  {
+    "id": "facilitation-engagement",
+    "title": "Facilitation & Stakeholder Engagement",
+    "subtitle": "Empowering communicators",
+    "ctaText": "Discuss an Engagement Project",
+    "icon": "users",
+    "summary": "We design and facilitate workshops, consultations, and engagement processes that bring diverse voices together and drive meaningful outcomes.",
+    "description": "Our facilitators have led engagement processes for federal departments, Indigenous communities, international organizations, and regulated industries. We design sessions that go beyond information-sharing — they build consensus, surface insights, and create shared commitment to action. We also deliver customized communications training workshops that build lasting internal capacity.",
+    "deliverables": [
+      "Workshop design and facilitation",
+      "Stakeholder consultations",
+      "Indigenous community engagement",
+      "Communications training programs",
+      "Change management support",
+      "Consensus-building processes"
+    ]
+  },
+  {
+    "id": "knowledge-mobilization",
+    "title": "Knowledge Mobilization",
+    "subtitle": "From research to real-world impact",
+    "ctaText": "Discuss a KMb Project",
+    "icon": "lightbulb",
+    "summary": "We bridge the gap between research and action — converting findings, discoveries, and evidence into communications that reach decision-makers and the public.",
+    "description": "Knowledge mobilization is our signature capability. We work with researchers, scientists, and policy experts to translate their work into formats that drive decisions and change behaviour. This means going beyond traditional dissemination: we identify key audiences, craft targeted messages, design accessible formats, and measure uptake. Our KMb work spans public health, environmental science, defence research, and genomics.",
+    "deliverables": [
+      "Research-to-action communication plans",
+      "Plain-language research summaries",
+      "Knowledge translation products",
+      "Science communication campaigns",
+      "Evidence briefs for decision-makers",
+      "Public-facing research content"
+    ]
+  }
+]

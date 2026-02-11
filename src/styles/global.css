@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+@theme {
+  --color-niva-navy: #0f1d2e;
+  --color-niva-blue: #1a5fb4;
+  --color-niva-sky: #3584e4;
+  --color-niva-light: #e8f1fc;
+  --color-niva-gold: #d4a843;
+  --color-niva-charcoal: #1e1e1e;
+  --color-niva-slate: #4a5568;
+  --color-niva-mist: #f7f9fc;
+  --color-niva-warm: #faf8f5;
+  --color-niva-cream: #fdf8f0;
+  --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    color: var(--color-niva-charcoal);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-niva-navy);
+  }
+}
+
+/* Smooth image loading */
+img {
+  transition: opacity 0.3s ease;
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--color-niva-light);
+  color: var(--color-niva-navy);
+}
+
+/* Focus styles for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-niva-blue);
+  outline-offset: 2px;
+}
+
+/* Animated gradient for hero sections */
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 15s ease infinite;
+}
+
+/* Fade in animation */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
+
+/* Stagger delays for card grids */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+
+/* Subtle hover lift */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Image overlay */
+.image-overlay {
+  position: relative;
+}
+.image-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(15, 29, 46, 0.6), rgba(15, 29, 46, 0.85));
+}
+.image-overlay > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Prose styling for blog posts */
+.prose-niva {
+  line-height: 1.8;
+  color: var(--color-niva-charcoal);
+}
+.prose-niva p {
+  margin-bottom: 1.5em;
+}
+.prose-niva h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 2.5em;
+  margin-bottom: 0.75em;
+  color: var(--color-niva-navy);
+}
+.prose-niva h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 2em;
+  margin-bottom: 0.5em;
+  color: var(--color-niva-navy);
+}
+.prose-niva ul, .prose-niva ol {
+  margin-bottom: 1.5em;
+  padding-left: 1.5em;
+}
+.prose-niva li {
+  margin-bottom: 0.5em;
+}
+.prose-niva blockquote {
+  border-left: 3px solid var(--color-niva-blue);
+  padding-left: 1.5em;
+  margin: 2em 0;
+  font-style: italic;
+  color: var(--color-niva-slate);
+}
+.prose-niva a {
+  color: var(--color-niva-blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose-niva a:hover {
+  color: var(--color-niva-navy);
+}
+.prose-niva strong {
+  color: var(--color-niva-navy);
+  font-weight: 600;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-niva-mist);
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c8d1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-niva-slate);
+}
+
+/* Scroll-reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+.reveal-delay-5 { transition-delay: 0.5s; }
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-32px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.reveal-left.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+.reveal-scale.revealed {
+  opacity: 1;
+  transform: scale(1);
+}

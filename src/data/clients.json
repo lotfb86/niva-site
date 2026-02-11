@@ -1,0 +1,112 @@
+{
+  "intro": "More than 500 clients across 130+ leading public, non-profit, and private sector organizations trust NIVA to address their most challenging communication needs.",
+  "categories": [
+    {
+      "name": "Canadian Federal Government",
+      "description": "We've supported over 30 federal departments and agencies with writing, design, and strategic communications.",
+      "clients": [
+        "Agriculture and Agri-Food Canada",
+        "Canada Revenue Agency",
+        "Canadian Coast Guard",
+        "Canadian Food Inspection Agency",
+        "Canadian Heritage",
+        "Canadian Institutes of Health Research",
+        "Canadian Nuclear Safety Commission",
+        "Canadian Security Intelligence Service",
+        "Correctional Service Canada",
+        "Courts Administration Service",
+        "Department of Justice",
+        "Department of National Defence",
+        "Employment and Social Development Canada",
+        "Environment and Climate Change Canada",
+        "Fisheries and Oceans Canada",
+        "Global Affairs Canada",
+        "Health Canada",
+        "Immigration, Refugees and Citizenship Canada",
+        "Indigenous Services Canada",
+        "Innovation, Science and Economic Development Canada",
+        "National Research Council",
+        "Natural Resources Canada",
+        "Parks Canada",
+        "Privy Council Office",
+        "Public Health Agency of Canada",
+        "Public Services and Procurement Canada",
+        "Royal Canadian Mounted Police",
+        "Statistics Canada",
+        "Transport Canada",
+        "Transportation Safety Board",
+        "Treasury Board Secretariat",
+        "Veterans Affairs Canada"
+      ]
+    },
+    {
+      "name": "International Organizations",
+      "description": "NIVA brings Canadian communication expertise to the world's most important multilateral organizations.",
+      "clients": [
+        "NATO Science & Technology Organization",
+        "European Space Agency",
+        "UN Office for Project Services",
+        "UN Development Programme",
+        "World Wildlife Fund Canada"
+      ]
+    },
+    {
+      "name": "Provincial & Municipal Government",
+      "description": "From provincial ministries to municipal governments, we help communicate policies and programs to diverse audiences.",
+      "clients": [
+        "City of Ottawa",
+        "Government of Ontario",
+        "Government of Alberta",
+        "Government of Manitoba",
+        "Ontario Ministry of Community Safety and Correctional Services",
+        "Ontario Ministry of Health and Long-Term Care"
+      ]
+    },
+    {
+      "name": "Regulated Entities",
+      "description": "Crown corporations and regulated industries trust NIVA for clear, compliant communications.",
+      "clients": [
+        "Atomic Energy of Canada Limited",
+        "Canada Mortgage and Housing Corporation",
+        "Canada Post Corporation",
+        "Canadian Hydrographic Service",
+        "Hydro One",
+        "Hydro Ottawa",
+        "Independent Electricity System Operator",
+        "Manitoba Hydro",
+        "NAV Canada"
+      ]
+    },
+    {
+      "name": "Non-Profit, NGO & Academic",
+      "description": "We help research institutions and non-profits translate their work into accessible, impactful communications.",
+      "clients": [
+        "Assembly of First Nations",
+        "Canadian Blood Services",
+        "Canadian Home Builders Association",
+        "Canadian Institute for Health Information",
+        "Canadian One Health Antimicrobial Resistance Alliance",
+        "Canadian Public Health Association",
+        "Federation of Canadian Municipalities",
+        "Genome Canada",
+        "National Collaborating Centre for Indigenous Health",
+        "Ottawa Heart Institute",
+        "University of Guelph"
+      ]
+    },
+    {
+      "name": "Private Sector",
+      "description": "Leading corporations rely on NIVA for communications that meet the highest professional standards.",
+      "clients": [
+        "CIBC",
+        "Esso",
+        "IBM",
+        "ICON International",
+        "Imperial Oil Limited",
+        "Procter and Gamble",
+        "Scotiabank",
+        "Sterling Software"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+---
+interface Props {
+  title: string;
+  subtitle?: string;
+  eyebrow?: string;
+  bgImage?: string;
+  bgClass?: string;
+  ctaText?: string;
+  ctaHref?: string;
+  ctaSecondaryText?: string;
+  ctaSecondaryHref?: string;
+}
+
+const { title, subtitle, eyebrow, bgImage, bgClass = 'bg-niva-navy', ctaText, ctaHref, ctaSecondaryText, ctaSecondaryHref } = Astro.props;
+---
+
+<section class={`relative overflow-hidden ${bgImage ? '' : bgClass} py-24 sm:py-32 lg:py-40`}>
+  {bgImage && (
+    <div class="absolute inset-0">
+      <img src={bgImage} alt="" class="w-full h-full object-cover" loading="eager" />
+      <!-- Layer 1: Warm tint that lets the image show through -->
+      <div class="absolute inset-0 bg-gradient-to-br from-niva-navy/70 via-niva-navy/50 to-niva-blue/40"></div>
+      <!-- Layer 2: Bottom vignette for text readability -->
+      <div class="absolute inset-0 bg-gradient-to-t from-niva-navy/80 via-niva-navy/30 to-transparent"></div>
+    </div>
+  )}
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      {eyebrow && (
+        <p class="text-sm font-semibold text-niva-gold uppercase tracking-widest mb-4">{eyebrow}</p>
+      )}
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight">{title}</h1>
+      {subtitle && (
+        <p class="mt-6 text-lg sm:text-xl text-gray-300 leading-relaxed max-w-2xl">{subtitle}</p>
+      )}
+      {ctaText && ctaHref && (
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a href={ctaHref} class="group px-8 py-4 bg-white text-niva-navy font-semibold rounded-lg hover:bg-niva-light transition-all text-center shadow-lg hover:shadow-xl inline-flex items-center justify-center gap-2">
+            {ctaText}
+            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+          </a>
+          {ctaSecondaryText && ctaSecondaryHref && (
+            <a href={ctaSecondaryHref} class="px-8 py-4 border-2 border-white/40 text-white font-semibold rounded-lg hover:border-white/70 hover:bg-white/10 backdrop-blur-sm transition-all text-center">
+              {ctaSecondaryText}
+            </a>
+          )}
+        </div>
+      )}
+      <slot />
+    </div>
+  </div>
+</section>

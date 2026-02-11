@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CTASection from '../components/CTASection.astro';
+import pages from '../data/pages.json';
+import services from '../data/services.json';
+import site from '../data/site.json';
+
+const serviceImages = [
+  '/images/stock/writing-desk.jpg',
+  '/images/stock/strategy-meeting.jpg',
+  '/images/stock/presentation.jpg',
+  '/images/stock/team-collaboration.jpg',
+  '/images/stock/laptop-work.jpg',
+];
+---
+
+<BaseLayout title={pages.services.title} description={pages.services.description}>
+
+  <PageHero
+    eyebrow="Our Services"
+    title="Expert communication solutions for complex organizations."
+    subtitle="From scientific writing to strategic communications, NIVA delivers end-to-end communication services that transform complex information into clear, actionable content."
+    bgImage="/images/pages/services-hero.jpg"
+    ctaText="Get a Quote"
+    ctaHref="/contact"
+    ctaSecondaryText="See Our Work"
+    ctaSecondaryHref="/portfolio"
+  />
+
+  <!-- Services List -->
+  <section class="py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {services.map((service, i) => (
+        <div id={service.id} class={`reveal flex flex-col lg:flex-row gap-12 items-center ${i > 0 ? 'mt-24 pt-24 border-t border-gray-200' : ''} ${i % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
+          <div class="lg:w-1/2">
+            <img src={serviceImages[i] || serviceImages[0]} alt={service.title} class="rounded-2xl shadow-lg w-full object-cover aspect-[4/3]" loading="lazy" />
+          </div>
+          <div class="lg:w-1/2">
+            <p class="text-sm font-semibold text-niva-blue uppercase tracking-wider mb-2">Service</p>
+            <h2 class="text-3xl font-bold text-niva-navy">{service.title}</h2>
+            <p class="text-lg font-medium text-niva-sky mt-2">{service.subtitle}</p>
+            <p class="mt-4 text-niva-slate leading-relaxed">{service.description}</p>
+            <div class="mt-6">
+              <h4 class="text-sm font-semibold text-niva-navy uppercase tracking-wider mb-3">What we deliver</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {service.deliverables.map((item: string) => (
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-niva-blue mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                    <span class="text-sm text-niva-slate">{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <a href="/contact" class="inline-flex items-center gap-2 mt-8 px-6 py-3 bg-niva-navy text-white font-semibold rounded-lg hover:bg-niva-blue transition-colors">
+              Discuss a {service.title} Project
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Why NIVA -->
+  <section class="bg-niva-mist py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <SectionHeading eyebrow="Why NIVA" title="What sets us apart" subtitle="Decades of experience working with the world's most demanding organizations." />
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl border border-gray-200">
+          <p class="text-4xl font-extrabold text-niva-navy">{site.projectsCompleted}</p>
+          <p class="mt-2 text-niva-slate">Projects completed</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl border border-gray-200">
+          <p class="text-4xl font-extrabold text-niva-navy">{site.organizationsServed}</p>
+          <p class="mt-2 text-niva-slate">Organizations served</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl border border-gray-200">
+          <p class="text-4xl font-extrabold text-niva-navy">{site.yearsExperience}</p>
+          <p class="mt-2 text-niva-slate">Years of experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTASection title="Need communication support?" subtitle="Tell us about your project and we'll show you how NIVA can help." buttonText="Get a Quote" buttonHref="/contact" secondaryText="View Our Portfolio" secondaryHref="/portfolio" bgImage="/images/stock/presentation.jpg" />
+</BaseLayout>

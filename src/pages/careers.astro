@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CTASection from '../components/CTASection.astro';
+import pages from '../data/pages.json';
+import site from '../data/site.json';
+---
+
+<BaseLayout title={pages.careers.title} description={pages.careers.description}>
+
+  <PageHero
+    eyebrow="Careers"
+    title="Build your career at NIVA."
+    subtitle="Join a team of experienced communicators, designers, and strategists who are passionate about transforming complex information into clear, impactful content."
+    bgImage="/images/pages/careers-hero.jpg"
+    ctaText="View Openings"
+    ctaHref="#apply"
+    ctaSecondaryText="Learn About NIVA"
+    ctaSecondaryHref="/about"
+  />
+
+  <!-- Why NIVA -->
+  <section class="py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="text-sm font-semibold text-niva-blue uppercase tracking-wider mb-3">Why NIVA</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-niva-navy leading-tight">Work that matters, with people who care.</h2>
+          <p class="mt-6 text-lg text-niva-slate leading-relaxed">
+            At NIVA, you'll work on projects that make a real difference &mdash; from helping government agencies communicate critical health information to supporting NATO's strategic communications. We value quality, curiosity, and collaboration.
+          </p>
+          <p class="mt-4 text-lg text-niva-slate leading-relaxed">
+            Based in Ottawa, our team brings together writers, editors, graphic designers, strategists, and project managers who share a commitment to excellence in communication.
+          </p>
+        </div>
+        <div>
+          <img src="/images/pages/careers-big.jpeg" alt="NIVA office environment" class="rounded-2xl shadow-xl w-full" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="bg-niva-mist py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading eyebrow="Benefits" title="What we offer" subtitle="We invest in our team's growth, wellbeing, and professional development." />
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {[
+          { title: 'Competitive Compensation', desc: 'Fair, transparent pay that reflects your skills and experience.', icon: 'M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z' },
+          { title: 'Health & Dental Benefits', desc: 'Comprehensive health, dental, and vision coverage for you and your family.', icon: 'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z' },
+          { title: 'Professional Development', desc: 'Ongoing training, conferences, and growth opportunities throughout your career.', icon: 'M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z' },
+          { title: 'Flexible Work', desc: 'Hybrid and remote work options that support your best work.', icon: 'M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6' },
+          { title: 'Meaningful Projects', desc: 'Work with leading organizations on projects that have real impact.', icon: 'M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z' },
+          { title: 'Collaborative Culture', desc: 'A supportive team environment where your ideas are valued.', icon: 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z' },
+        ].map((benefit) => (
+          <div class="reveal bg-white p-6 rounded-2xl border border-gray-200 hover:shadow-lg transition-shadow">
+            <div class="w-12 h-12 bg-niva-light rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-niva-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d={benefit.icon} /></svg>
+            </div>
+            <h3 class="text-lg font-bold text-niva-navy">{benefit.title}</h3>
+            <p class="mt-2 text-sm text-niva-slate leading-relaxed">{benefit.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Apply -->
+  <section id="apply" class="py-24 sm:py-32">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-bold text-niva-navy">Interested in joining NIVA?</h2>
+      <p class="mt-4 text-lg text-niva-slate">We're always looking for talented communicators, designers, and project managers. Even if we don't have a current opening, we'd love to hear from you.</p>
+      <div class="mt-8">
+        <a href={`mailto:${site.careersEmail}`} class="inline-flex items-center gap-2 px-8 py-4 bg-niva-navy text-white font-semibold rounded-xl hover:bg-niva-blue transition-colors shadow-lg hover:shadow-xl">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+          Send Your Resume
+        </a>
+      </div>
+      <p class="mt-4 text-sm text-niva-slate">Email us at <a href={`mailto:${site.careersEmail}`} class="text-niva-blue hover:underline">{site.careersEmail}</a></p>
+    </div>
+  </section>
+
+  <CTASection title="Not looking for a job? We can still work together." subtitle="Learn how NIVA can support your organization's communication needs." buttonText="Explore Our Services" buttonHref="/services" secondaryText="View Our Work" secondaryHref="/portfolio" bgImage="/images/stock/office-modern.jpg" variant="warm" />
+</BaseLayout>

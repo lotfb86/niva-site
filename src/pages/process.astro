@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CTASection from '../components/CTASection.astro';
+import pages from '../data/pages.json';
+import process from '../data/process.json';
+import site from '../data/site.json';
+---
+
+<BaseLayout title={pages.process.title} description={pages.process.description}>
+
+  <PageHero
+    eyebrow="Our Process"
+    title="A proven framework, refined over 2,000+ projects."
+    subtitle="Our four-phase methodology delivers predictable, high-quality outcomes for every communication challenge &mdash; from short-turnaround documents to multi-year strategic programs."
+    bgImage="/images/pages/process-hero.jpg"
+    ctaText="Get a Quote"
+    ctaHref="/contact"
+    ctaSecondaryText="View Our Work"
+    ctaSecondaryHref="/portfolio"
+  />
+
+  <!-- Phases -->
+  <section class="py-24 sm:py-32">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading eyebrow="The NIVA Method" title="Four phases, one clear path" subtitle="Each phase builds on the last, creating a structured and transparent process from kickoff to delivery." />
+      <div class="mt-16 space-y-12 relative">
+        <!-- Timeline connector -->
+        <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-niva-blue via-niva-sky to-niva-light hidden md:block"></div>
+        {process.phases.map((phase, i) => (
+          <div class="relative flex gap-8">
+            <div class="hidden md:flex shrink-0 w-16 h-16 rounded-2xl bg-gradient-to-br from-niva-blue to-niva-navy items-center justify-center shadow-lg z-10">
+              <span class="text-2xl font-extrabold text-white">{i + 1}</span>
+            </div>
+            <div class="reveal bg-white p-8 rounded-2xl border border-gray-200 flex-1 hover:shadow-lg transition-shadow">
+              <div class="flex items-center gap-3 md:hidden mb-4">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-niva-blue to-niva-navy flex items-center justify-center">
+                  <span class="text-lg font-extrabold text-white">{i + 1}</span>
+                </div>
+                <span class="text-sm font-semibold text-niva-blue uppercase tracking-wider">Phase {i + 1}</span>
+              </div>
+              <h3 class="text-2xl font-bold text-niva-navy">{phase.title}</h3>
+              <p class="mt-3 text-niva-slate leading-relaxed">{phase.description}</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                {phase.deliverables.map((deliverable: string) => (
+                  <span class="text-xs px-3 py-1.5 rounded-full bg-niva-light text-niva-blue font-medium">{deliverable}</span>
+                ))}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality Checklist -->
+  <section class="bg-niva-mist py-24 sm:py-32">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <SectionHeading eyebrow="Quality Assurance" title="Our 10-point quality checklist" subtitle="Every deliverable passes through our comprehensive quality checklist before it reaches you." />
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        {process.checklist.map((item: string, i: number) => (
+          <div class="flex items-start gap-3 bg-white p-5 rounded-xl border border-gray-200">
+            <div class="w-7 h-7 rounded-full bg-niva-blue flex items-center justify-center shrink-0">
+              <span class="text-xs font-bold text-white">{i + 1}</span>
+            </div>
+            <span class="text-niva-navy font-medium">{item}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div>
+          <p class="text-4xl font-extrabold text-niva-navy">{site.projectsCompleted}</p>
+          <p class="mt-1 text-sm text-niva-slate">Projects completed</p>
+        </div>
+        <div>
+          <p class="text-4xl font-extrabold text-niva-navy">{site.yearsExperience}</p>
+          <p class="mt-1 text-sm text-niva-slate">Years of experience</p>
+        </div>
+        <div>
+          <p class="text-4xl font-extrabold text-niva-navy">{site.clientsServed}</p>
+          <p class="mt-1 text-sm text-niva-slate">Clients served</p>
+        </div>
+        <div>
+          <p class="text-4xl font-extrabold text-niva-navy">{site.organizationsServed}</p>
+          <p class="mt-1 text-sm text-niva-slate">Organizations</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTASection title="Ready to start a project?" subtitle="Let's put our process to work for your organization." buttonText="Get in Touch" buttonHref="/contact" secondaryText="View Our Portfolio" secondaryHref="/portfolio" bgImage="/images/stock/laptop-work.jpg" />
+</BaseLayout>

@@ -1,0 +1,11 @@
+[
+  { "label": "About", "href": "/about" },
+  { "label": "Services", "href": "/services" },
+  { "label": "Portfolio", "href": "/portfolio" },
+  { "label": "Process", "href": "/process" },
+  { "label": "Clients", "href": "/clients" },
+  { "label": "Testimonials", "href": "/testimonials" },
+  { "label": "Insights", "href": "/insights" },
+  { "label": "Careers", "href": "/careers" },
+  { "label": "Contact", "href": "/contact" }
+]
